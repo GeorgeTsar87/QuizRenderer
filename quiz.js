@@ -241,7 +241,7 @@ class QuizController {
     constructor(model, view) {
         this.model = model;
         this.view = view;
-        this.timeLeft = 60;
+        this.timeLeft = 180;
         this.timerInterval = null;
 
         this.model.loadFromStorage();
@@ -332,6 +332,74 @@ const questions = [
         type: "text",
         options: [],
         correct: "Eich"
+    },
+        {
+        text: "Как объявить переменную в JavaScript, которая не может быть переопределена?",
+        type: "single",
+        options: ["let", "const", "var"],
+        correct: "const"
+    },
+    {
+        text: "Какие из перечисленных значений являются ложными (falsy) в JavaScript?",
+        type: "multiple",
+        options: ["0", "Пустая строка (``)", "[]", "null"],
+        correct: ["0", "Пустая строка (``)", "null"]
+    },
+    {
+        text: "Что выведет console.log(typeof null)?",
+        type: "single",
+        options: ["\"null\"", "\"object\"", "\"undefined\""],
+        correct: "\"object\""
+    },
+    {
+        text: "Какой метод добавляет элемент в конец массива?",
+        type: "single",
+        options: ["push()", "pop()", "unshift()", "shift()"],
+        correct: "push()"
+    },
+    {
+        text: "Что делает оператор `===`?",
+        type: "single",
+        options: [
+            "Сравнивает значения с приведением типов",
+            "Сравнивает значения без приведения типов",
+            "Присваивает значение"
+        ],
+        correct: "Сравнивает значения без приведения типов"
+    },
+    {
+        text: "Каким образом можно перебрать все свойства объекта?",
+        type: "multiple",
+        options: ["for...in", "for...of", "Object.keys().forEach()", "Object.values().forEach()"],
+        correct: ["for...in", "Object.keys().forEach()"]
+    },
+    {
+        text: "Сколько будет 2 + '2' в JavaScript?",
+        type: "single",
+        options: ["4", "'22'", "22", "NaN"],
+        correct: "'22'"
+    },
+    {
+        text: "Как правильно создать класс в ES6?",
+        type: "single",
+        options: ["class MyClass {}", "function MyClass() {}", "MyClass = class {}"],
+        correct: "class MyClass {}"
+    },
+    {
+        text: "Что такое event delegation?",
+        type: "single",
+        options: [
+            "Назначение обработчика каждому элементу",
+            "Один обработчик на родителя для всех дочерних",
+            "Отмена события"
+        ],
+        correct: "Один обработчик на родителя для всех дочерних"
+    },
+    {
+        text: "Какой метод преобразует JSON-строку в объект?",
+        type: "single",
+        options: ["JSON.stringify()", "JSON.parse()", "toString()"],
+        correct: "JSON.parse()"
     }
 ];
 
